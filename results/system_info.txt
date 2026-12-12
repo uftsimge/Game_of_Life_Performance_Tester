@@ -1,0 +1,7 @@
+os: Windows-11-10.0.26300-SP0
+cpu: 13th Gen Intel(R) Core(TM) i7-13700H
+logical_cores: 20
+python: CPython 3.13.2
+python_compiler: MSC v.1942 64 bit (AMD64)
+ram_gb: 31.7
+numpy: yok
